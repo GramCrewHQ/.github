@@ -5,7 +5,7 @@
 <h1 align="center">GramCrew</h1>
 <p align="center">
   <strong>Connect Telegram to your own AI.</strong><br />
-  Safe Telegram MCP connector &amp; open-source Local Bridge for Claude, ChatGPT, Grok Bot, Gemini, Muse, OpenClaw, and any MCP-compatible AI.
+  Summarize busy groups, search past chats in seconds, and draft client replies right inside Claude, ChatGPT, Grok Bot, Gemini, Muse, OpenClaw, and any MCP-compatible AI.
 </p>
 
 <p align="center">
@@ -16,25 +16,25 @@
 
 ---
 
-## Two ways to connect Telegram safely
+## What you can do with GramCrew
+
+- **Daily group summaries** — Turn hundreds of overnight messages across your Telegram groups into a calm morning brief on your schedule.
+- **Instant chat search** — Ask in plain words to find a quote, link, address, or decision buried in past conversations.
+- **Draft & follow up faster** — Spot waiting client DMs and prepare replies in your own tone inside the AI app you already use.
+- **Bring your own AI** — Keep your existing Claude, ChatGPT, Grok Bot, Gemini, Muse, or OpenClaw subscription, memory, and routines.
+
+## Two ways to run
 
 | Mode | Best for | How it works |
 | --- | --- | --- |
-| **Local Self-Hosted** *(open source)* | Maximum local control &amp; full group/history access | Runs on your own Mac, Windows PC, or Linux/NAS (Docker optional). QR sign-in keeps your Telegram login inside your own OS keychain — never uploaded. |
-| **Cloud Always-On** *(Remote MCP)* | Phone, web &amp; desktop access 24/7 | Always-on managed Remote MCP using Telegram's official Bot API 10.0 Business Bot. Works from Claude &amp; ChatGPT mobile and web apps even when your laptop is off. |
+| **Local Self-Hosted** *(open source)* | Full local control &amp; external group/history access | Runs on your own Mac, Windows PC, or Linux/NAS (Docker optional). QR sign-in keeps your Telegram login inside your own OS keychain. |
+| **Cloud Always-On** *(Remote MCP)* | Phone, web &amp; desktop access 24/7 | Always-on managed Remote MCP using Telegram's official Bot API 10.0 Business Bot — works even when your laptop is off. |
 
-## Built around four safety promises
+## Built for privacy &amp; safety
 
-- **Only chats you pick** — Nothing is shared by default. Family and personal chats stay invisible to your AI.
-- **Draft-first replies** — Outbound replies start as previews you approve, unless you explicitly configure your own AI rules.
-- **Unread badges stay untouched** — Reading summaries never clears your blue unread counters in Telegram.
-- **Isolated &amp; deletable anytime** — Per-account storage tied to your Telegram User ID, with instant physical deletion via `/deletedata`.
-
-## Works with the AI you already use
-
-Keep your existing AI subscription, prompts, memory, and daily schedules:
-
-- **Claude** · **ChatGPT** · **Grok Bot** · **Gemini** · **Muse** · **OpenClaw** · **+ any AI app that supports MCP**
+- **Allowlist-only access** — You pick which work chats and groups your AI can see; family and personal chats stay private.
+- **Draft-first guardrails** — Outbound replies start as previews you approve unless you explicitly configure your own rules.
+- **Unread-badge &amp; deletion controls** — Reading summaries leaves your Telegram unread badges untouched, and `/deletedata` clears cloud indexes anytime.
 
 ## Coming soon in this organization
 
