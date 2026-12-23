@@ -5,12 +5,12 @@
 <h1 align="center">GramCrew</h1>
 <p align="center">
   <strong>Connect all your Telegram accounts to your own AI, safely.</strong><br />
-  Local-first multi-account Telegram MCP gateway with flexible sync rules, read-receipt protection, draft-first replies, and full audit logs. Works with Claude, ChatGPT, Grok Bot, Gemini, Muse, OpenClaw, and any MCP-compatible AI.
+  Local-first multi-account Telegram MCP gateway with flexible sync rules, login-code protection, local prompt-injection guardrails, read-receipt protection, draft-first replies, and full audit logs. Works with Claude, ChatGPT, Grok Bot, Gemini, Muse, OpenClaw, and any MCP-compatible AI.
 </p>
 
 <p align="center">
   <a href="https://github.com/GramCrewHQ/telegram-mcp"><img src="https://img.shields.io/badge/Open_Source-telegram--mcp-0B4A3D?style=flat-square&logo=github" alt="telegram-mcp" /></a>
-  <a href="https://gramcrew.com"><img src="https://img.shields.io/badge/Website-gramcrew.com-1A5E4B?style=flat-square" alt="Website" /></a>
+  <a href="https://gramcrew.com"><img src="https://img.shields.io/badge/Website-gramcrew.com-1A5E4B?style=flat-square&logo=github" alt="Website" /></a>
   <a href="https://t.me/GramCrewHQ"><img src="https://img.shields.io/badge/Telegram-%40GramCrewHQ-3390EC?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
   <a href="https://x.com/GramCrewHQ"><img src="https://img.shields.io/badge/X-%40GramCrewHQ-0D1C17?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
@@ -23,22 +23,24 @@
 
 Our auditable open-source Go core and standalone CLI for connecting Telegram accounts to AI tools locally:
 
-- **Native multi-account support**: connect work, personal, and support accounts side by side with isolated OS keychain encryption and per-account rules.
+- **Native multi-account support**: connect work, personal, and support accounts side by side with QR code or phone-code sign-in, isolated OS keychain encryption, and per-account rules.
 - **Flexible sync rules engine**: sync All DMs, All Groups, or specific Telegram Folders, with per-chat and batch exclusions where **Exclude always wins**.
-- **Cross-account safety guards**: when multiple accounts share the same group, AI calls must target the right account explicitly so replies never go out from the wrong profile.
+- **Built-in safety guardrails**: Telegram's official login-code chat (`777000`) is hard-blocked in code across every tool and index; inbound messages are wrapped in untrusted data tags with local rule checks for shell commands, credential probes, and prompt injection.
+- **Cross-account safety**: when multiple accounts share the same group, AI calls must target the right account explicitly so replies never go out from the wrong profile.
 - **Safe by default**: zero unread-badge damage when reading, draft-first outbound replies, and a local audit log of every AI request.
-- **Runs anywhere**: standalone CLI binary, Docker image (`ghcr.io/gramcrewhq/telegram-mcp`), or bundled inside the free GramCrew desktop app with automatic shared-daemon detection.
+- **Runs anywhere**: standalone CLI binary, npm launcher (`@gramcrew/telegram-mcp`), Docker image (`ghcr.io/gramcrewhq/telegram-mcp`), or bundled inside the free GramCrew desktop app with automatic shared-daemon detection.
 
-## Two ways to use GramCrew
+## Local vs Cloud
 
-| Mode | Best for | Status |
+| Mode | Best for | Where it runs |
 | --- | --- | --- |
-| **Free Desktop App + Open-Source CLI** | Zero-setup QR sign-in, visual multi-account sync rules, 14 languages (including Arabic RTL), and built-in `gramcrew` CLI | **Available now** ([gramcrew.com](https://gramcrew.com) · [`telegram-mcp`](https://github.com/GramCrewHQ/telegram-mcp)) |
-| **Cloud Always-On** | Phone, web, and 24/7 access when your laptop is off | **Coming soon** ([Early Access on `@GramCrewHQ`](https://t.me/GramCrewHQ)) |
+| **Open-Source Local** ([`telegram-mcp`](https://github.com/GramCrewHQ/telegram-mcp) · [Desktop App](https://gramcrew.com/download)) | Desktop and terminal AI clients, zero-upload local storage, 14-language desktop UI | On your own computer or server |
+| **[GramCrew Cloud](https://gramcrew.com)** | 24/7 access from Claude and ChatGPT on phone and web with your laptop closed | Managed cloud service |
 
 ## Links & Contact
 
 - Website & Guides: [gramcrew.com](https://gramcrew.com)
+- Security Architecture: [gramcrew.com/docs/security](https://gramcrew.com/docs/security)
 - Open-Source Core: [github.com/GramCrewHQ/telegram-mcp](https://github.com/GramCrewHQ/telegram-mcp)
 - Updates & Help: [t.me/GramCrewHQ](https://t.me/GramCrewHQ)
 - Follow on X: [x.com/GramCrewHQ](https://x.com/GramCrewHQ)
