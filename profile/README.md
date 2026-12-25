@@ -25,9 +25,10 @@ Our auditable open-source Go core and standalone CLI for connecting Telegram acc
 
 - **Native multi-account support**: connect work, personal, and support accounts side by side with QR code or phone-code sign-in, isolated OS keychain encryption, and per-account rules.
 - **Flexible sync rules engine**: sync All DMs, All Groups, or specific Telegram Folders, with per-chat and batch exclusions where **Exclude always wins**.
-- **Built-in safety guardrails**: Telegram's official login-code chat (`777000`) is hard-blocked in code across every tool and index; inbound messages are wrapped in untrusted data tags with local rule checks for shell commands, credential probes, and prompt injection.
+- **Built-in safety guardrails**: Telegram's official login-code chat (`777000`) is hard-blocked in code across every tool and index; inbound messages are marked as untrusted data, with local rule checks for shell commands, credential probes, and prompt injection.
 - **Cross-account safety**: when multiple accounts share the same group, AI calls must target the right account explicitly so replies never go out from the wrong profile.
 - **Safe by default**: zero unread-badge damage when reading, draft-first outbound replies, and a local audit log of every AI request.
+- **Short answers by default**: chats reach your AI as compact text instead of JSON, and links stay complete. An AI stuck in a loop is paused for a moment, which helps keep Telegram from limiting the account.
 - **Runs anywhere**: standalone CLI binary, npm launcher (`@gramcrew/telegram-mcp`), Docker image (`ghcr.io/gramcrewhq/telegram-mcp`), or bundled inside the free GramCrew desktop app with automatic shared-daemon detection.
 
 ## Local vs Cloud
