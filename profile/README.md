@@ -29,14 +29,17 @@ Our auditable open-source Go core and standalone CLI for connecting Telegram acc
 - **Cross-account safety**: when multiple accounts share the same group, AI calls must target the right account explicitly so replies never go out from the wrong profile.
 - **Safe by default**: zero unread-badge damage when reading, draft-first outbound replies, and a local audit log of every AI request.
 - **Short answers by default**: chats reach your AI as compact text instead of JSON, and links stay complete. An AI stuck in a loop is paused for a moment, which helps keep Telegram from limiting the account.
-- **Runs anywhere**: standalone CLI binary, npm launcher (`@gramcrew/telegram-mcp`), Docker image (`ghcr.io/gramcrewhq/telegram-mcp`), or bundled inside the free GramCrew desktop app with automatic shared-daemon detection.
+- **Runs anywhere**: standalone CLI binary, npm launcher (`@gramcrew/telegram-mcp`), Docker image (`ghcr.io/gramcrewhq/telegram-mcp`), or bundled inside the GramCrew desktop app with automatic shared-daemon detection.
 
 ## Local vs Cloud
 
 | Mode | Best for | Where it runs |
 | --- | --- | --- |
-| **Open-Source Local** ([`telegram-mcp`](https://github.com/GramCrewHQ/telegram-mcp) · [Desktop App](https://gramcrew.com/download)) | Desktop and terminal AI clients, zero-upload local storage, 14-language desktop UI | On your own computer or server |
+| **Open-source core and CLI** ([`telegram-mcp`](https://github.com/GramCrewHQ/telegram-mcp)) | Terminal and desktop AI clients, zero-upload local storage | On your own computer or server |
+| **[Desktop App](https://gramcrew.com/download)** | The same core with a visual interface in 14 languages | On your own computer |
 | **[GramCrew Cloud](https://gramcrew.com)** | 24/7 access from Claude and ChatGPT on phone and web with your laptop closed | Managed cloud service |
+
+Only the core and the CLI are open source. The desktop app's interface and GramCrew Cloud are closed source.
 
 ## Links & Contact
 
